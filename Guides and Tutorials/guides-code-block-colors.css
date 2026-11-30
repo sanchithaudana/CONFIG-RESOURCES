@@ -1,0 +1,19 @@
+/* Display-only syntax colors for Guides and Tutorials. */
+.theme-light { --gcb-keyword: #7135a6; --gcb-string: #176638; --gcb-number: #9a440d; --gcb-comment: #606975; --gcb-function: #145b9e; --gcb-operator: #9d2866; }
+.theme-dark { --gcb-keyword: #d5a6ff; --gcb-string: #8ddb9c; --gcb-number: #ffc078; --gcb-comment: #a0aab8; --gcb-function: #8fc5ff; --gcb-operator: #ff9ccc; }
+:is(.workspace-leaf-content[data-type="markdown"][data-path^="Guides and Tutorials/"], .workspace-leaf-content[data-type="markdown"]:has(> .view-header [data-path^="Guides and Tutorials/"]), body:has(.nav-file-title.is-active[data-path^="Guides and Tutorials/"]) .workspace-leaf.mod-active .workspace-leaf-content[data-type="markdown"]) {
+  --code-keyword: var(--gcb-keyword);
+  --code-string: var(--gcb-string);
+  --code-value: var(--gcb-number);
+  --code-comment: var(--gcb-comment);
+  --code-function: var(--gcb-function);
+  --code-operator: var(--gcb-operator);
+  & :is(.markdown-preview-view pre code, .markdown-source-view .cm-line.HyperMD-codeblock) {
+    & :is(.token.keyword, .token.atrule, .cm-keyword, .cm-def) { color: var(--gcb-keyword); }
+    & :is(.token.string, .token.char, .cm-string, .cm-string-2) { color: var(--gcb-string); }
+    & :is(.token.number, .token.boolean, .token.constant, .cm-number, .cm-atom) { color: var(--gcb-number); }
+    & :is(.token.comment, .cm-comment) { color: var(--gcb-comment); }
+    & :is(.token.function, .token.builtin, .token.property, .cm-builtin, .cm-property, .cm-variable-2) { color: var(--gcb-function); }
+    & :is(.token.operator, .token.variable, .cm-operator, .cm-variableName, .cm-variable-3) { color: var(--gcb-operator); }
+  }
+}

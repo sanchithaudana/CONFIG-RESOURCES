@@ -1,0 +1,28 @@
+/* Display only. No Markdown changes. */
+:is(.nav-folder-title, .nav-file-title):is([data-path="Guides and Tutorials"], [data-path^="Guides and Tutorials/"]) { --guide-accent: var(--color-cyan); color: var(--guide-accent); }
+:is(.nav-folder-title, .nav-file-title):is([data-path="Guides and Tutorials/DB"], [data-path^="Guides and Tutorials/DB/"], [data-path="Guides and Tutorials/Openbao"], [data-path^="Guides and Tutorials/Openbao/"]) { --guide-accent: var(--color-purple); }
+:is(.nav-folder-title, .nav-file-title):is([data-path="Guides and Tutorials/Git"], [data-path^="Guides and Tutorials/Git/"], [data-path="Guides and Tutorials/Server Update"], [data-path^="Guides and Tutorials/Server Update/"]) { --guide-accent: var(--color-orange); }
+:is(.nav-folder-title, .nav-file-title):is([data-path="Guides and Tutorials/Linux Tips"], [data-path^="Guides and Tutorials/Linux Tips/"], [data-path="Guides and Tutorials/Ubuntu"], [data-path^="Guides and Tutorials/Ubuntu/"], [data-path="Guides and Tutorials/Android"], [data-path^="Guides and Tutorials/Android/"]) { --guide-accent: var(--color-green); }
+:is(.nav-folder-title, .nav-file-title):is([data-path="Guides and Tutorials/Apache Guides"], [data-path^="Guides and Tutorials/Apache Guides/"], [data-path="Guides and Tutorials/Nginx Guides"], [data-path^="Guides and Tutorials/Nginx Guides/"]) { --guide-accent: var(--color-blue); }
+
+/* Prefer the note's own path when exposed; otherwise follow the active file in Files. */
+:is(
+  .workspace-leaf-content[data-type="markdown"][data-path^="Guides and Tutorials/"],
+  .workspace-leaf-content[data-type="markdown"]:has(> .view-header [data-path^="Guides and Tutorials/"]),
+  body:has(.nav-file-title.is-active[data-path^="Guides and Tutorials/"]) .workspace-leaf.mod-active .workspace-leaf-content[data-type="markdown"]
+) {
+  --inline-title-color: var(--color-purple);
+  --h1-color: var(--color-purple);
+  --h2-color: var(--color-blue);
+  --h3-color: var(--color-cyan);
+  --h4-color: var(--color-green);
+  --h5-color: var(--color-orange);
+  --h6-color: var(--color-pink);
+  --bold-color: var(--color-orange);
+  --italic-color: var(--color-purple);
+  --link-color: var(--color-blue);
+  --link-external-color: var(--color-blue);
+  --list-marker-color: var(--color-cyan);
+  --blockquote-border-color: var(--color-purple);
+  --code-background: color-mix(in srgb, var(--color-cyan) 9%, var(--background-secondary));
+}
