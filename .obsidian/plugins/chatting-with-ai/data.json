@@ -19,104 +19,8 @@
       {
         "provider": "chatgpt-oauth",
         "identity": "9442f92e03e2331d43a0c02bd113c0ead5aa0cc9a232d394bfdcd03bd561ac6f",
-        "fetchedAt": 1796092644347,
+        "fetchedAt": 1796265416894,
         "models": [
-          {
-            "value": "gpt-6.2-sol",
-            "label": "GPT-6.2-Sol",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 500000
-          },
-          {
-            "value": "gpt-6.2-astra",
-            "label": "GPT-6.2-Astra",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 272000
-          },
-          {
-            "value": "gpt-6.1-terra",
-            "label": "GPT-6.1 Terra",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 500000
-          },
-          {
-            "value": "gpt-6.1-sol",
-            "label": "GPT-6.1-Sol",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 500000
-          },
-          {
-            "value": "gpt-6-astra",
-            "label": "GPT-6-Astra",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 272000
-          },
-          {
-            "value": "gpt-6-sol",
-            "label": "GPT-6-Sol",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "medium",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 272000
-          },
           {
             "value": "gpt-6-luna",
             "label": "GPT-6-Luna",
@@ -126,38 +30,6 @@
               "high",
               "xhigh",
               "max"
-            ],
-            "defaultReasoningEffort": "medium",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 272000
-          },
-          {
-            "value": "gpt-5.6-sol",
-            "label": "GPT-5.6-Sol",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
-            ],
-            "defaultReasoningEffort": "low",
-            "supportsReasoningSummary": true,
-            "supportsParallelTools": true,
-            "contextWindow": 272000
-          },
-          {
-            "value": "gpt-5.6-terra",
-            "label": "GPT-5.6-Terra",
-            "reasoningEfforts": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max",
-              "ultra"
             ],
             "defaultReasoningEffort": "medium",
             "supportsReasoningSummary": true,
@@ -183,8 +55,8 @@
       }
     ],
     "clientVersion": {
-      "value": "0.172.0",
-      "checkedAt": 1796092641436
+      "value": "0.173.0",
+      "checkedAt": 1796265414092
     }
   }
 }
