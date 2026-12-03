@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Guides and Tutorials/DB/03. Permission Management.md",
+                "file": "Guides and Tutorials/DB/01. Backup & Restore.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03. Permission Management"
+              "title": "01. Backup & Restore"
             }
           }
         ]
@@ -202,10 +202,10 @@
   },
   "active": "78605dcd5035faf3",
   "lastOpenFiles": [
+    "Guides and Tutorials/DB/03. Permission Management.md",
     "Guides and Tutorials/DB/DB Connection.md",
     "Guides and Tutorials/DB/05 MySql Slow Quary Logs Deletion for Storage.md",
     "Guides and Tutorials/DB/04. Troubleshooting.md",
-    "Guides and Tutorials/DB/03. Permission Management.md",
     "Guides and Tutorials/DB/02. User Management.md",
     "Guides and Tutorials/DB/01. Backup & Restore.md",
     "Guides and Tutorials/Apache Guides/03. Vhosts Check.md",
