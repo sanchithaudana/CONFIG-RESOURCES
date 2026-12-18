@@ -19,7 +19,7 @@
       {
         "provider": "chatgpt-oauth",
         "identity": "9442f92e03e2331d43a0c02bd113c0ead5aa0cc9a232d394bfdcd03bd561ac6f",
-        "fetchedAt": 1797476596703,
+        "fetchedAt": 1797563391710,
         "models": [
           {
             "value": "gpt-6-luna",
@@ -55,8 +55,8 @@
       }
     ],
     "clientVersion": {
-      "value": "0.178.0",
-      "checkedAt": 1797476592478
+      "value": "0.179.0",
+      "checkedAt": 1797563388429
     }
   }
 }
